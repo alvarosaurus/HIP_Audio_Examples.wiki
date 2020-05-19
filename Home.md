@@ -75,7 +75,22 @@ The acoustic concept is based on the requirements documented in the project prop
 
 Given a collection of good quality recordings, this concept can be realized technically, however, as is shown by the examples below, the environmentalist message is not conveyed with sufficient clarity for a layperson to grasp. Therefore, these audio playback application should be presented in conjunction with visualizations and text.
 
+### Examples
+Here is an example of a fictitious encounter between a blue whale and a large ship. The ship passes by from left to right, while the whale stays at the center of the soundscape. Both recordings are infrasonic, so they have been sped up 10x to bring them into the human hearing range.
 
+Please listen to the file: https://github.com/alvarosaurus/HIP_Audio_Examples/blob/master/audio/blue_whale_ship.mp3?raw=true
+
+A spectrogram of the sound is not informative at all (fig 3). The sounds are too low to be told apart visually. Therefore a spectrogram is in this case not a useful visualization for conveying the wanted message.
+
+![](https://raw.githubusercontent.com/alvarosaurus/HIP_Audio_Examples/master/images/blue_whale_ship_spectrogram.png)
+
+*Fig 3: Spectrogram of whale and ship*
+
+An overlay of the waveforms of the ship (in red) and the whale (in blue) is perhaps a better visualization. The overlapping parts of the wave can be rendered using logical exclusion functions and it can be seen, if properly explained, that the sound channel used by the whale is saturated by the ship (fig 4)
+
+![](https://raw.githubusercontent.com/alvarosaurus/HIP_Audio_Examples/master/images/blue_whale_ship_overlay.png)
+
+*Fig 4: Overlay of waveforms of whale and ship.*
 
 ## Links
 ## MfN projects
