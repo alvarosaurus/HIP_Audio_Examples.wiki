@@ -66,7 +66,6 @@ Two kinds of views allow for playback and visualization of the audio recordings 
 
 These views use standardized audio diagrams, such as spectrograms and waveform diagrams. This simple visualization allows for browsing, grouping and sorting of the recordings using metadata, thus providing a low-level exploratory access to the audio recordings.
 
-![mediathek](/uploads/424e0ea342de4ca36f39e4862a5499ff/mediathek.png)
 
 *Fig 2: Results of an audio search for the keyword “Pazifischer Ozean” on the information platform. Note that the search result combines field recordings of biological and non-biological origin.*
 
