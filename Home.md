@@ -78,7 +78,7 @@ Given a collection of good quality recordings, this concept can be realized tech
 ### Examples
 Here is an example of a fictitious encounter between a blue whale and a large ship. The ship passes by from left to right, while the whale stays at the center of the soundscape. Both recordings are infrasonic, so they have been sped up 10x to bring them into the human hearing range.
 
-Please listen to the file: https://github.com/alvarosaurus/HIP_Audio_Examples/blob/master/audio/blue_whale_ship.mp3?raw=true
+Please listen to the file: https://github.com/alvarosaurus/HIP_Audio_Examples/blob/master/audio/blue_whale_ship.mp3?raw=true and try to make out the whale and the ship. To an untrained ear, this recording is incomprehensible without extensive explanation, so the mesage will not be cummunicated convincingly.
 
 A spectrogram of the sound is not informative at all (fig 3). The sounds are too low to be told apart visually. Therefore a spectrogram is in this case not a useful visualization for conveying the wanted message.
 
@@ -86,11 +86,13 @@ A spectrogram of the sound is not informative at all (fig 3). The sounds are too
 
 *Fig 3: Spectrogram of whale and ship*
 
-An overlay of the waveforms of the ship (in red) and the whale (in blue) is perhaps a better visualization. The overlapping parts of the wave can be rendered using logical exclusion functions and it can be seen, if properly explained, that the sound channel used by the whale is saturated by the ship (fig 4)
+An overlay of the waveforms of the ship (in red) and the whale (in white) is perhaps a better visualization. The overlapping parts of the wave (in light blue) can be rendered using logical exclusion functions and it can be seen, if properly explained, that the sound channel used by the whale is saturated by the ship (fig 4), granted, this image needs some prettying up.
 
 ![](https://raw.githubusercontent.com/alvarosaurus/HIP_Audio_Examples/master/images/blue_whale_ship_overlay.png)
 
 *Fig 4: Overlay of waveforms of whale and ship.*
+
+Still, the waveform diagram requires some technical knowledge or willingness to open up to acoustic visualizations, which is perhaps too much to ask from a layperson already overwhelmed by information, either on the web or at the museum. There are other possiilities that I wish to explore. For example, using the rythmical patterns of the noise to shake the text accompanying the sound would be in my opiniion a very effective way of making a lasting impression. 
 
 ## Links
 ## MfN projects
