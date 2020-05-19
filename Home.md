@@ -66,8 +66,9 @@ Two kinds of views allow for playback and visualization of the audio recordings 
 
 These views use standardized audio diagrams, such as spectrograms and waveform diagrams. This simple visualization allows for browsing, grouping and sorting of the recordings using metadata, thus providing a low-level exploratory access to the audio recordings.
 
+![](https://raw.githubusercontent.com/alvarosaurus/HIP_Audio_Examples/master/images/mediathek.png)
 
-*Fig 2: Results of an audio search for the keyword “Pazifischer Ozean” on the information platform. Note that the search result combines field recordings of biological and non-biological origin.*
+* Fig 2: Results of an audio search for the keyword “Pazifischer Ozean” on the information platform. Note that the search result combines field recordings of biological and non-biological origin.*
 
 ## Acoustic concept
 The acoustic concept is based on the requirements documented in the project proposal: an adult layperson should be able to experience underwater soundscapes and noise pollution from the perspective of selected marine animals.
