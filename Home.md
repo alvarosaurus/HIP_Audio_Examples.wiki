@@ -92,7 +92,11 @@ An overlay of the waveforms of the ship (in red) and the whale (in white) is per
 
 *Fig 4: Overlay of waveforms of whale and ship.*
 
-Still, the waveform diagram requires some technical knowledge or willingness to open up to acoustic visualizations, which is perhaps too much to ask from a layperson already overwhelmed by information, either on the web or at the museum. There are other possiilities that I wish to explore. For example, using the rythmical patterns of the noise to shake the text accompanying the sound would be in my opiniion a very effective way of making a lasting impression. 
+Still, the waveform diagram requires some technical knowledge or willingness to open up to acoustic visualizations, which is perhaps too much to ask from a layperson already overwhelmed by information, either on the web or at the museum. There are other possiilities that I wish to explore. For example, using the rythmical patterns of the noise to shake the text accompanying the sound (fig 5) would be in my opiniion a very effective way of making a lasting impression. 
+
+![](https://raw.githubusercontent.com/alvarosaurus/HIP_Audio_Examples/master/images/shake.gif)
+
+* Fig 5: shaking the text using the rythmical patterns of the ship (simulated)*
 
 ## Links
 ## MfN projects
